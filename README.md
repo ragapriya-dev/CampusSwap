@@ -36,5 +36,5 @@ To connect a live Supabase project:
 3. Restart `npm run dev`.
 
 ##Live demo
-campusswap-silk.vercel.app
+[CampusSwap - Live Website](https://campusswap-silk.vercel.app)
 
