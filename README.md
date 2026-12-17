@@ -34,3 +34,7 @@ To connect a live Supabase project:
 1. Copy `.env.example` to `.env` and set your public `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (never expose `service_role` keys in frontend code).
 2. Run `supabase/schema.sql` in your Supabase SQL Editor.
 3. Restart `npm run dev`.
+
+##Live demo
+campusswap-silk.vercel.app
+
